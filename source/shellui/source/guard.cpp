@@ -131,7 +131,7 @@ void *shellui_worker(void *argument) {
     if (welcome_pending && home_finished()) {
       welcome_pending = false;
       notify_loaded(
-          (std::string("Welcome to " NAME_SYM " ") + version_name).c_str());
+          (std::string("Willkommen bei " NAME_SYM " ") + version_name).c_str());
     }
 
     save_settings();

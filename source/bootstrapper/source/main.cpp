@@ -223,7 +223,7 @@ static void log_line(const char *line) { hen_log(INFO, "%s", line); }
 static bool launch_latest() {
   std::vector<uint8_t> image;
 
-  if (!config_enabled("debug.load_latest")) {
+  if (true || !config_enabled("debug.load_latest")) {
     hen_log(INFO,
             "[Update] debug.load_latest is off; " UPDATE_FILE " is not loaded");
     return false;

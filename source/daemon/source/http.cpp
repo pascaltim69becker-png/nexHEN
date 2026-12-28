@@ -882,7 +882,7 @@ static void *update_check_thread(void *) {
 }
 
 void start_update_check() {
-  if (!access(UPDATE_CHECKED_MARKER, F_OK) ||
+  if (true || !access(UPDATE_CHECKED_MARKER, F_OK) ||
       !touch_file(UPDATE_CHECKED_MARKER))
     return;
 
