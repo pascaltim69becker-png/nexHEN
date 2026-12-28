@@ -1052,7 +1052,7 @@ int main() {
   }
 
   if (!start_service(*service_for(ELFLDR))) {
-    notify("ELF Loader handoff failed; load nexHEN again");
+    notify("ELF Loader handoff failed; load DEX MoDz PS5 HEN again");
     return 1;
   }
 
@@ -1106,7 +1106,7 @@ int main() {
       if (!alive && (daemon_seen || uptime_ms() - daemon_sent > 30000)) {
         hen_log(ERROR, "[Boot] The daemon %s before it was ready",
                 daemon_seen ? "exited" : "never started");
-        notify("The daemon did not start— load " NAME " again");
+        notify("The daemon did not start— load " NAME_SYM " again");
 
         return 1;
       }

@@ -174,7 +174,7 @@ int main() {
 
   mono_thread_attach(Root_Domain);
 
-  system_version_label = short_version(sw.version_str) + " (" NAME " " +
+  system_version_label = short_version(sw.version_str) + " (" NAME_SYM " " +
                          version_name + "b" + build_number + ")";
 
   if (!set_version_string(system_version_label.c_str())) {

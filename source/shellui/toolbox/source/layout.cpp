@@ -75,7 +75,7 @@ struct Token {
 
 constexpr Token tokens[] = {
     {"{NAME_SYM}", NAME_SYM},
-    {"{NAME}", NAME},
+    {"{NAME}", NAME_SYM},
     {"{SHARE}", SHARE_BUTTON},
 #ifdef RNPS_DUMP_DIR
     {"{RNPS_DUMP_DIR}", RNPS_DUMP_DIR},

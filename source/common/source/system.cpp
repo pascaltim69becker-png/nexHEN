@@ -774,7 +774,7 @@ int notify(const char *format, ...) {
 
   summary["icon"] = {{"type", "Predefined"},
                      {"parameters", {{"icon", "download"}}}};
-  summary["message"]["body"] = std::string(NAME) + " Notification";
+  summary["message"]["body"] = std::string(NAME_SYM) + " Notification";
 
   toast["createdDateTime"] = created;
   toast["updatedDateTime"] = created;

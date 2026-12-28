@@ -919,7 +919,7 @@ void pick_new_folder() {
     hen_log(WARN, "[Folders] No room for a new folder for %s; %zu is the limit",
             title.c_str(), kMaxFolders);
 
-    const std::string limit = "You already have the most folders " NAME
+    const std::string limit = "You already have the most folders " NAME_SYM
                               " supports (" +
                               std::to_string(kMaxFolders) + ").";
     const std::string notice =

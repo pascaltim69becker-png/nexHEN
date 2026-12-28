@@ -224,7 +224,7 @@ bool apply_update(const char *path, std::string &message) {
   const release_tag running = running_release();
 
   if (update.build < 0) {
-    message = "That update is not a " NAME " build for " PLATFORM_NAME;
+    message = "That update is not a " NAME_SYM " build for " PLATFORM_NAME;
     return false;
   }
 

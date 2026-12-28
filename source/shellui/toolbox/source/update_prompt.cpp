@@ -35,7 +35,7 @@ void open_update_prompt(MonoObject *scene) {
   if (update_dialog)
     return;
 
-  MonoObject *dialog = show_message_dialog(scene, "Update " NAME,
+  MonoObject *dialog = show_message_dialog(scene, "Update " NAME_SYM,
                                            update_prompt_text, "RELEASE",
                                            "NIGHTLY");
 

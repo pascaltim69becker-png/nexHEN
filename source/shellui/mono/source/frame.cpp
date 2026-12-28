@@ -96,7 +96,7 @@ void on_render_detour(MonoObject *instance) {
       open_debug_settings();
 
     if (!initialized) {
-      set_version_string((display_version() + " (" NAME " " + version_name +
+      set_version_string((display_version() + " (" NAME_SYM " " + version_name +
                           "b" + build_number + ")")
                              .c_str());
       run_disc_pass();
