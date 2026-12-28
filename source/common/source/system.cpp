@@ -761,7 +761,7 @@ int notify(const char *format, ...) {
                   {"parameters", {{"url", ICONS_DIR "logo.png"}}}};
   view["message"]["body"] = message;
   view["subMessage"]["body"] =
-      std::string(NAME_SYM " ") + version_name + " by ItsJokerZz";
+      std::string(NAME_SYM " ") + version_name + " by DEX MoDz, based on nexHEN by ItsJokerZz";
 
   if (action_uri) {
     json &action = view["actions"].emplace_back();

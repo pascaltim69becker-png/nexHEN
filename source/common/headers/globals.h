@@ -27,7 +27,7 @@ along with this program; see the file COPYING. If not, see
 #define PLATFORM_NAME "PS4"
 #define PLATFORM_TAG "ps4"
 
-#define NAME_SYM NAME ""
+#define NAME_SYM "DEX MoDz PS5 HEN"
 
 #define FAN_TARGET_MIN 45u
 #define FAN_TARGET_MAX 95u
@@ -48,7 +48,7 @@ along with this program; see the file COPYING. If not, see
 #define PLATFORM_NAME "PS5"
 #define PLATFORM_TAG "ps5"
 
-#define NAME_SYM NAME ""
+#define NAME_SYM "DEX MoDz PS5 HEN"
 
 #define FAN_TARGET_MIN 50
 #define FAN_TARGET_MAX 95

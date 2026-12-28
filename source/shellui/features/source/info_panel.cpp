@@ -847,7 +847,7 @@ bool panel_symbol_ready() {
 
   if (!manager.get() || !field || !vtable) {
     hen_log(WARN, "[InfoPanel] No symbol table to borrow the %s symbol from",
-            NAME);
+            NAME_SYM);
     return false;
   }
 

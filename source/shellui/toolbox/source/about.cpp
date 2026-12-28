@@ -71,9 +71,8 @@ void append_about_page(XMLDocument &doc, XMLElement *list, const char *page) {
   std::vector<std::string> lines;
 
   if (!strcmp(page, "id_credits")) {
-    lines.push_back(std::string("Thanks for choosing " NAME_SYM " ") +
-                    version_name + " (build " + build_number +
-                    "), open-source by ItsJokerZz.");
+    lines.push_back(std::string("Created by DEX MoDz (modified version)"));
+    lines.push_back("Based on nexHEN by ItsJokerZz and contributors (GPLv3+)");
   } else if (!strcmp(page, "id_about_credits")) {
     lines.assign(std::begin(credit_lines), std::end(credit_lines));
   } else if (!strcmp(page, "id_about_testers")) {
